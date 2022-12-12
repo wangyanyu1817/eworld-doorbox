@@ -1,0 +1,4 @@
+doorbox为代码文件夹
+通信协议为自动门控制箱技术协议（3）.docx
+语言为python
+硬件为MultCtrlBoard
