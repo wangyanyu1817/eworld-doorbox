@@ -217,7 +217,7 @@ class comm(object):
                     datapool['state'][led_map[i][0]] = led_stat.enable
             print("open door")
             if datapool['pulse_enable'] == True:
-                delay(500)
+                delay(5000)
                 print("time to disable signal")
                 for i in range(button_cnt):
                     if data[5] & (0x01 << i):
